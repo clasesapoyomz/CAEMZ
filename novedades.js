@@ -3,7 +3,7 @@
 const archivos = [
     "clases-apoyo-aysic.html",
     "aviso-estruch-noviembre.html",
-    "nuevas-clases-de-apoyo-de-quimica.html"
+    "nuevas-clases-de-apoyo-de-quimica.html",
     "clases-de-consulta-extraordinaria-de-matematicas.html"
 ];
 
