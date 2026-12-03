@@ -67,8 +67,10 @@ img {
 }
 
 .encabezado img {
-    width: min(600px, 100%);
+    width: min(480px, 80%);
     display: block;
+    height: auto;
+    object-fit: contain;
 }
 
 /* NAVEGACIÓN */
