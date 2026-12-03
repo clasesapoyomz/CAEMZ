@@ -67,7 +67,7 @@ img {
 }
 
 .encabezado img {
-    width: min(480px, 80%);
+    width: min(430px, 80%);
     display: block;
     height: auto;
     object-fit: contain;
