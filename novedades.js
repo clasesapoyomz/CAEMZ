@@ -5,6 +5,7 @@ const archivos = [
     "aviso-estruch-noviembre.html",
     "nuevas-clases-de-apoyo-de-quimica.html",
     "clases-de-consulta-extraordinaria-de-matematicas.html"
+    "clase-de-apoyo-de-la-profesora-pacheco.html"
 ];
 
 // Cargar una novedad desde su archivo HTML
