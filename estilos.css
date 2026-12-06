@@ -726,3 +726,40 @@ textarea {
         width: 100%;
     }
 }
+
+/* PERFIL DEL CREADOR */
+
+.perfil-creador {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 30px auto 15px;
+    text-align: center;
+}
+
+.perfil-creador img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--azul);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+.perfil-creador a {
+    color: var(--azul);
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.perfil-creador a:hover {
+    color: var(--azul-hover);
+    text-decoration: underline;
+}
+
+.perfil-creador span {
+    color: var(--gris);
+    font-size: 14px;
+}
